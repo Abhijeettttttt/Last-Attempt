@@ -43,7 +43,7 @@ export const defaultTheme: ThemeTokens = {
   typography: {
     bodySize: '16px',
     headingSizes: ['48px', '32px', '24px'],
-    fontFamily: 'Inter, system-ui, -apple-system, sans-serif',
+    fontFamily: 'Sora, system-ui, -apple-system, sans-serif',
   },
   animation: {
     duration: '200ms',

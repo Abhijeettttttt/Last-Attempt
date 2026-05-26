@@ -26,7 +26,7 @@ export function Logo({ size }: LogoProps) {
         className={`font-bold ${isSmall ? 'text-lg' : 'text-4xl'}`}
         style={{
           color: 'var(--color-primary, #4f46e5)',
-          fontFamily: 'var(--font-family, Inter, system-ui, sans-serif)',
+          fontFamily: 'var(--font-family, Sora, system-ui, sans-serif)',
         }}
         aria-label="Last Attempt"
         data-testid="logo-fallback"
@@ -88,7 +88,7 @@ export function Logo({ size }: LogoProps) {
           dominantBaseline="middle"
           textAnchor="start"
           fill="var(--color-text, #1e293b)"
-          fontFamily="Inter, system-ui, sans-serif"
+          fontFamily="Sora, system-ui, sans-serif"
           fontWeight="700"
           fontSize="26"
           letterSpacing="0.5"
