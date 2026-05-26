@@ -1,0 +1,1208 @@
+[
+  {
+    "id": "upsc-cse",
+    "name": "UPSC Civil Services Examination",
+    "slug": "upsc-cse",
+    "category": "Civil Services",
+    "conductingBody": "UPSC",
+    "level": "national",
+    "description": "The Civil Services Examination (CSE) is conducted by the Union Public Service Commission for recruitment to various Civil Services of the Government of India, including IAS, IPS, and IFS.",
+    "syllabus": [
+      {
+        "id": "prelims",
+        "title": "Preliminary Examination",
+        "children": [
+          {
+            "id": "gs1",
+            "title": "General Studies Paper I",
+            "children": [
+              { "id": "gs1-history", "title": "Indian History and Culture" },
+              { "id": "gs1-geography", "title": "Indian and World Geography" },
+              { "id": "gs1-polity", "title": "Indian Polity and Governance" },
+              { "id": "gs1-economy", "title": "Economic and Social Development" },
+              { "id": "gs1-environment", "title": "Environment and Ecology" },
+              { "id": "gs1-science", "title": "General Science" }
+            ]
+          },
+          {
+            "id": "csat",
+            "title": "CSAT (Paper II)",
+            "children": [
+              { "id": "csat-comprehension", "title": "Comprehension" },
+              { "id": "csat-reasoning", "title": "Logical Reasoning and Analytical Ability" },
+              { "id": "csat-math", "title": "Basic Numeracy and Data Interpretation" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mains",
+        "title": "Main Examination",
+        "children": [
+          { "id": "mains-essay", "title": "Essay" },
+          { "id": "mains-gs1", "title": "General Studies I - Heritage, Culture, History, Geography" },
+          { "id": "mains-gs2", "title": "General Studies II - Governance, Polity, Constitution" },
+          { "id": "mains-gs3", "title": "General Studies III - Technology, Economy, Environment" },
+          { "id": "mains-gs4", "title": "General Studies IV - Ethics, Integrity, Aptitude" },
+          { "id": "mains-optional", "title": "Optional Subject Papers (I & II)" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": 21,
+      "maxAge": 32,
+      "requiredDegree": "Bachelor's degree from a recognized university",
+      "maxAttempts": 6,
+      "additionalNotes": "Age relaxation of 5 years for SC/ST and 3 years for OBC candidates"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 0.1, "totalApplicants": 1100000, "totalPassed": 1016 },
+        { "year": 2022, "passPercentage": 0.09, "totalApplicants": 1060000, "totalPassed": 933 },
+        { "year": 2021, "passPercentage": 0.1, "totalApplicants": 1057000, "totalPassed": 1105 },
+        { "year": 2020, "passPercentage": 0.08, "totalApplicants": 1040000, "totalPassed": 886 },
+        { "year": 2019, "passPercentage": 0.09, "totalApplicants": 980000, "totalPassed": 927 }
+      ],
+      "competitionRatio": 1083
+    },
+    "featured": true,
+    "lastUpdated": "2024-08-15"
+  },
+  {
+    "id": "jee-main",
+    "name": "JEE Main",
+    "slug": "jee-main",
+    "category": "Engineering",
+    "conductingBody": "NTA",
+    "level": "national",
+    "description": "Joint Entrance Examination (Main) is conducted for admission to undergraduate engineering programs at NITs, IIITs, and other centrally funded technical institutions across India.",
+    "syllabus": [
+      {
+        "id": "jee-physics",
+        "title": "Physics",
+        "children": [
+          {
+            "id": "jee-physics-mechanics",
+            "title": "Mechanics",
+            "children": [
+              { "id": "jee-phy-kinematics", "title": "Kinematics" },
+              { "id": "jee-phy-laws", "title": "Laws of Motion" },
+              { "id": "jee-phy-work", "title": "Work, Energy and Power" }
+            ]
+          },
+          {
+            "id": "jee-physics-electro",
+            "title": "Electrodynamics",
+            "children": [
+              { "id": "jee-phy-current", "title": "Current Electricity" },
+              { "id": "jee-phy-magnetic", "title": "Magnetic Effects of Current" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jee-chemistry",
+        "title": "Chemistry",
+        "children": [
+          { "id": "jee-chem-physical", "title": "Physical Chemistry" },
+          { "id": "jee-chem-organic", "title": "Organic Chemistry" },
+          { "id": "jee-chem-inorganic", "title": "Inorganic Chemistry" }
+        ]
+      },
+      {
+        "id": "jee-math",
+        "title": "Mathematics",
+        "children": [
+          { "id": "jee-math-algebra", "title": "Algebra" },
+          { "id": "jee-math-calculus", "title": "Calculus" },
+          { "id": "jee-math-coordinate", "title": "Coordinate Geometry" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": null,
+      "maxAge": 25,
+      "requiredDegree": "Class 12 passed or appearing",
+      "maxAttempts": null,
+      "additionalNotes": "No age limit for B.Arch/B.Planning"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 26.5, "totalApplicants": 1200000, "totalPassed": 318000 },
+        { "year": 2022, "passPercentage": 25.8, "totalApplicants": 1100000, "totalPassed": 283800 },
+        { "year": 2021, "passPercentage": 24.2, "totalApplicants": 940000, "totalPassed": 227480 },
+        { "year": 2020, "passPercentage": 23.5, "totalApplicants": 860000, "totalPassed": 202100 },
+        { "year": 2019, "passPercentage": 22.8, "totalApplicants": 930000, "totalPassed": 212040 }
+      ],
+      "competitionRatio": 12
+    },
+    "featured": true,
+    "lastUpdated": "2024-07-20"
+  },
+  {
+    "id": "jee-advanced",
+    "name": "JEE Advanced",
+    "slug": "jee-advanced",
+    "category": "Engineering",
+    "conductingBody": "IIT",
+    "level": "national",
+    "description": "Joint Entrance Examination (Advanced) is conducted for admission to the Indian Institutes of Technology (IITs). Only top 250,000 JEE Main qualifiers are eligible.",
+    "syllabus": [
+      {
+        "id": "adv-physics",
+        "title": "Physics",
+        "children": [
+          {
+            "id": "adv-phy-general",
+            "title": "General Physics",
+            "children": [
+              { "id": "adv-phy-units", "title": "Units and Dimensions" },
+              { "id": "adv-phy-errors", "title": "Errors in Measurement" }
+            ]
+          },
+          {
+            "id": "adv-phy-mechanics",
+            "title": "Mechanics",
+            "children": [
+              { "id": "adv-phy-rotation", "title": "Rotational Mechanics" },
+              { "id": "adv-phy-gravitation", "title": "Gravitation" }
+            ]
+          },
+          { "id": "adv-phy-thermo", "title": "Thermal Physics" },
+          { "id": "adv-phy-optics", "title": "Optics" }
+        ]
+      },
+      {
+        "id": "adv-chemistry",
+        "title": "Chemistry",
+        "children": [
+          { "id": "adv-chem-physical", "title": "Physical Chemistry" },
+          { "id": "adv-chem-inorganic", "title": "Inorganic Chemistry" },
+          { "id": "adv-chem-organic", "title": "Organic Chemistry" }
+        ]
+      },
+      {
+        "id": "adv-math",
+        "title": "Mathematics",
+        "children": [
+          { "id": "adv-math-algebra", "title": "Algebra" },
+          { "id": "adv-math-trigonometry", "title": "Trigonometry" },
+          { "id": "adv-math-calculus", "title": "Differential and Integral Calculus" },
+          { "id": "adv-math-vectors", "title": "Vectors and 3D Geometry" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": null,
+      "maxAge": 25,
+      "requiredDegree": "Class 12 passed or appearing with Physics and Mathematics",
+      "maxAttempts": 2,
+      "additionalNotes": "Must be in top 250,000 of JEE Main. Age relaxation of 5 years for SC/ST/PwD"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 5.2, "totalApplicants": 250000, "totalPassed": 13000 },
+        { "year": 2022, "passPercentage": 5.0, "totalApplicants": 250000, "totalPassed": 12500 },
+        { "year": 2021, "passPercentage": 5.1, "totalApplicants": 250000, "totalPassed": 12750 },
+        { "year": 2020, "passPercentage": 4.8, "totalApplicants": 250000, "totalPassed": 12000 },
+        { "year": 2019, "passPercentage": 4.9, "totalApplicants": 245000, "totalPassed": 12005 }
+      ],
+      "competitionRatio": 19
+    },
+    "featured": true,
+    "lastUpdated": "2024-06-10"
+  },
+  {
+    "id": "neet-ug",
+    "name": "NEET UG",
+    "slug": "neet-ug",
+    "category": "Medical",
+    "conductingBody": "NTA",
+    "level": "national",
+    "description": "National Eligibility cum Entrance Test (Undergraduate) is the single entrance examination for admission to MBBS, BDS, AYUSH, and other medical courses in India.",
+    "syllabus": [
+      {
+        "id": "neet-physics",
+        "title": "Physics",
+        "children": [
+          {
+            "id": "neet-phy-class11",
+            "title": "Class 11 Physics",
+            "children": [
+              { "id": "neet-phy-motion", "title": "Motion in a Straight Line" },
+              { "id": "neet-phy-laws", "title": "Laws of Motion" },
+              { "id": "neet-phy-thermo", "title": "Thermodynamics" }
+            ]
+          },
+          {
+            "id": "neet-phy-class12",
+            "title": "Class 12 Physics",
+            "children": [
+              { "id": "neet-phy-electrostatics", "title": "Electrostatics" },
+              { "id": "neet-phy-optics", "title": "Ray Optics and Wave Optics" },
+              { "id": "neet-phy-atoms", "title": "Atoms and Nuclei" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "neet-chemistry",
+        "title": "Chemistry",
+        "children": [
+          { "id": "neet-chem-physical", "title": "Physical Chemistry" },
+          { "id": "neet-chem-organic", "title": "Organic Chemistry" },
+          { "id": "neet-chem-inorganic", "title": "Inorganic Chemistry" }
+        ]
+      },
+      {
+        "id": "neet-biology",
+        "title": "Biology",
+        "children": [
+          { "id": "neet-bio-botany", "title": "Botany" },
+          { "id": "neet-bio-zoology", "title": "Zoology" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": 17,
+      "maxAge": 25,
+      "requiredDegree": "Class 12 passed with Physics, Chemistry, and Biology",
+      "maxAttempts": null,
+      "additionalNotes": "Upper age limit relaxation of 5 years for reserved categories"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 56.2, "totalApplicants": 2100000, "totalPassed": 1180200 },
+        { "year": 2022, "passPercentage": 54.8, "totalApplicants": 1870000, "totalPassed": 1024760 },
+        { "year": 2021, "passPercentage": 52.1, "totalApplicants": 1610000, "totalPassed": 838810 },
+        { "year": 2020, "passPercentage": 56.4, "totalApplicants": 1590000, "totalPassed": 896760 },
+        { "year": 2019, "passPercentage": 53.6, "totalApplicants": 1520000, "totalPassed": 814720 }
+      ],
+      "competitionRatio": 25
+    },
+    "featured": true,
+    "lastUpdated": "2024-09-01"
+  },
+  {
+    "id": "cat",
+    "name": "Common Admission Test (CAT)",
+    "slug": "cat",
+    "category": "Management",
+    "conductingBody": "IIM",
+    "level": "national",
+    "description": "The Common Admission Test is a computer-based test for admission to graduate management programs at IIMs and other top business schools in India.",
+    "syllabus": [
+      {
+        "id": "cat-varc",
+        "title": "Verbal Ability and Reading Comprehension",
+        "children": [
+          { "id": "cat-rc", "title": "Reading Comprehension" },
+          { "id": "cat-verbal", "title": "Verbal Ability" },
+          { "id": "cat-grammar", "title": "Grammar and Sentence Correction" }
+        ]
+      },
+      {
+        "id": "cat-dilr",
+        "title": "Data Interpretation and Logical Reasoning",
+        "children": [
+          { "id": "cat-di", "title": "Data Interpretation" },
+          { "id": "cat-lr", "title": "Logical Reasoning" },
+          { "id": "cat-puzzles", "title": "Puzzles and Arrangements" }
+        ]
+      },
+      {
+        "id": "cat-quant",
+        "title": "Quantitative Ability",
+        "children": [
+          { "id": "cat-arithmetic", "title": "Arithmetic" },
+          { "id": "cat-algebra", "title": "Algebra" },
+          { "id": "cat-geometry", "title": "Geometry and Mensuration" },
+          { "id": "cat-numbers", "title": "Number Systems" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": null,
+      "maxAge": null,
+      "requiredDegree": "Bachelor's degree with minimum 50% marks (45% for SC/ST/PwD)",
+      "maxAttempts": null,
+      "additionalNotes": "Final year students can also apply"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 5.0, "totalApplicants": 290000, "totalPassed": 14500 },
+        { "year": 2022, "passPercentage": 4.8, "totalApplicants": 280000, "totalPassed": 13440 },
+        { "year": 2021, "passPercentage": 4.5, "totalApplicants": 230000, "totalPassed": 10350 },
+        { "year": 2020, "passPercentage": 4.2, "totalApplicants": 220000, "totalPassed": 9240 },
+        { "year": 2019, "passPercentage": 4.6, "totalApplicants": 244000, "totalPassed": 11224 }
+      ],
+      "competitionRatio": 20
+    },
+    "featured": true,
+    "lastUpdated": "2024-11-01"
+  },
+  {
+    "id": "gate",
+    "name": "Graduate Aptitude Test in Engineering (GATE)",
+    "slug": "gate",
+    "category": "Engineering",
+    "conductingBody": "IIT",
+    "level": "national",
+    "description": "GATE is an examination that tests the comprehensive understanding of various undergraduate subjects in engineering and science for admission to postgraduate programs and PSU recruitment.",
+    "syllabus": [
+      {
+        "id": "gate-general",
+        "title": "General Aptitude",
+        "children": [
+          { "id": "gate-verbal", "title": "Verbal Ability" },
+          { "id": "gate-numerical", "title": "Numerical Ability" }
+        ]
+      },
+      {
+        "id": "gate-core",
+        "title": "Core Subject (varies by paper)",
+        "children": [
+          {
+            "id": "gate-cse",
+            "title": "Computer Science (CS)",
+            "children": [
+              { "id": "gate-cs-algo", "title": "Algorithms and Data Structures" },
+              { "id": "gate-cs-os", "title": "Operating Systems" },
+              { "id": "gate-cs-dbms", "title": "Database Management Systems" },
+              { "id": "gate-cs-networks", "title": "Computer Networks" }
+            ]
+          },
+          {
+            "id": "gate-ece",
+            "title": "Electronics and Communication (EC)",
+            "children": [
+              { "id": "gate-ec-signals", "title": "Signals and Systems" },
+              { "id": "gate-ec-analog", "title": "Analog Circuits" },
+              { "id": "gate-ec-digital", "title": "Digital Circuits" }
+            ]
+          }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": null,
+      "maxAge": null,
+      "requiredDegree": "Bachelor's degree in Engineering/Technology or Master's in Science",
+      "maxAttempts": null,
+      "additionalNotes": "No age limit. Valid for 3 years from date of result"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 17.6, "totalApplicants": 900000, "totalPassed": 158400 },
+        { "year": 2022, "passPercentage": 16.8, "totalApplicants": 870000, "totalPassed": 146160 },
+        { "year": 2021, "passPercentage": 17.2, "totalApplicants": 720000, "totalPassed": 123840 },
+        { "year": 2020, "passPercentage": 16.5, "totalApplicants": 690000, "totalPassed": 113850 },
+        { "year": 2019, "passPercentage": 15.9, "totalApplicants": 680000, "totalPassed": 108120 }
+      ],
+      "competitionRatio": 6
+    },
+    "featured": true,
+    "lastUpdated": "2024-03-15"
+  },
+  {
+    "id": "ssc-cgl",
+    "name": "SSC Combined Graduate Level (CGL)",
+    "slug": "ssc-cgl",
+    "category": "Civil Services",
+    "conductingBody": "SSC",
+    "level": "national",
+    "description": "SSC CGL is conducted for recruitment to various Group B and Group C posts in ministries, departments, and organizations of the Government of India.",
+    "syllabus": [
+      {
+        "id": "ssc-tier1",
+        "title": "Tier I (Preliminary)",
+        "children": [
+          { "id": "ssc-t1-reasoning", "title": "General Intelligence and Reasoning" },
+          { "id": "ssc-t1-gk", "title": "General Awareness" },
+          { "id": "ssc-t1-quant", "title": "Quantitative Aptitude" },
+          { "id": "ssc-t1-english", "title": "English Comprehension" }
+        ]
+      },
+      {
+        "id": "ssc-tier2",
+        "title": "Tier II (Mains)",
+        "children": [
+          { "id": "ssc-t2-quant", "title": "Quantitative Abilities" },
+          { "id": "ssc-t2-english", "title": "English Language and Comprehension" },
+          { "id": "ssc-t2-stats", "title": "Statistics" },
+          { "id": "ssc-t2-gk", "title": "General Studies (Finance and Economics)" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 32,
+      "requiredDegree": "Bachelor's degree from a recognized university",
+      "maxAttempts": null,
+      "additionalNotes": "Age varies by post. Relaxation for SC/ST/OBC/PwD as per government rules"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 3.2, "totalApplicants": 3000000, "totalPassed": 96000 },
+        { "year": 2022, "passPercentage": 2.8, "totalApplicants": 2800000, "totalPassed": 78400 },
+        { "year": 2021, "passPercentage": 3.0, "totalApplicants": 2500000, "totalPassed": 75000 },
+        { "year": 2020, "passPercentage": 2.5, "totalApplicants": 2400000, "totalPassed": 60000 },
+        { "year": 2019, "passPercentage": 2.7, "totalApplicants": 2300000, "totalPassed": 62100 }
+      ],
+      "competitionRatio": 31
+    },
+    "featured": true,
+    "lastUpdated": "2024-05-20"
+  },
+  {
+    "id": "ibps-po",
+    "name": "IBPS Probationary Officer (PO)",
+    "slug": "ibps-po",
+    "category": "Banking",
+    "conductingBody": "IBPS",
+    "level": "national",
+    "description": "IBPS PO exam is conducted for recruitment of Probationary Officers in participating public sector banks across India.",
+    "syllabus": [
+      {
+        "id": "ibps-prelims",
+        "title": "Preliminary Examination",
+        "children": [
+          { "id": "ibps-pre-english", "title": "English Language" },
+          { "id": "ibps-pre-quant", "title": "Quantitative Aptitude" },
+          { "id": "ibps-pre-reasoning", "title": "Reasoning Ability" }
+        ]
+      },
+      {
+        "id": "ibps-mains",
+        "title": "Mains Examination",
+        "children": [
+          { "id": "ibps-main-reasoning", "title": "Reasoning and Computer Aptitude" },
+          { "id": "ibps-main-gk", "title": "General/Economy/Banking Awareness" },
+          { "id": "ibps-main-english", "title": "English Language" },
+          { "id": "ibps-main-quant", "title": "Data Analysis and Interpretation" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": 20,
+      "maxAge": 30,
+      "requiredDegree": "Bachelor's degree from a recognized university",
+      "maxAttempts": null,
+      "additionalNotes": "Must have valid score in IBPS PO Preliminary exam"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 2.1, "totalApplicants": 4500000, "totalPassed": 94500 },
+        { "year": 2022, "passPercentage": 1.9, "totalApplicants": 4200000, "totalPassed": 79800 },
+        { "year": 2021, "passPercentage": 2.0, "totalApplicants": 3800000, "totalPassed": 76000 },
+        { "year": 2020, "passPercentage": 1.8, "totalApplicants": 3600000, "totalPassed": 64800 },
+        { "year": 2019, "passPercentage": 2.2, "totalApplicants": 3500000, "totalPassed": 77000 }
+      ],
+      "competitionRatio": 48
+    },
+    "featured": true,
+    "lastUpdated": "2024-10-01"
+  },
+  {
+    "id": "ugc-net",
+    "name": "UGC NET",
+    "slug": "ugc-net",
+    "category": "Teaching",
+    "conductingBody": "NTA",
+    "level": "national",
+    "description": "The National Eligibility Test (NET) determines eligibility for the post of Assistant Professor and for the award of Junior Research Fellowship in Indian universities and colleges.",
+    "syllabus": [
+      {
+        "id": "ugc-paper1",
+        "title": "Paper I (General)",
+        "children": [
+          { "id": "ugc-teaching", "title": "Teaching Aptitude" },
+          { "id": "ugc-research", "title": "Research Aptitude" },
+          { "id": "ugc-comprehension", "title": "Reading Comprehension" },
+          { "id": "ugc-communication", "title": "Communication" },
+          { "id": "ugc-reasoning", "title": "Reasoning (including Mathematical)" },
+          { "id": "ugc-ict", "title": "ICT and People & Environment" }
+        ]
+      },
+      {
+        "id": "ugc-paper2",
+        "title": "Paper II (Subject Specific)",
+        "children": [
+          { "id": "ugc-subject", "title": "Chosen Subject (from 83 subjects)" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": null,
+      "maxAge": null,
+      "requiredDegree": "Master's degree with minimum 55% marks (50% for SC/ST/OBC/PwD)",
+      "maxAttempts": null,
+      "additionalNotes": "For JRF: maximum age 31 years (relaxation for reserved categories). No age limit for Assistant Professor eligibility"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 6.5, "totalApplicants": 1600000, "totalPassed": 104000 },
+        { "year": 2022, "passPercentage": 6.2, "totalApplicants": 1450000, "totalPassed": 89900 },
+        { "year": 2021, "passPercentage": 6.0, "totalApplicants": 1200000, "totalPassed": 72000 },
+        { "year": 2020, "passPercentage": 5.8, "totalApplicants": 1100000, "totalPassed": 63800 },
+        { "year": 2019, "passPercentage": 6.1, "totalApplicants": 1050000, "totalPassed": 64050 }
+      ],
+      "competitionRatio": 15
+    },
+    "featured": true,
+    "lastUpdated": "2024-06-25"
+  },
+  {
+    "id": "sbi-po",
+    "name": "SBI Probationary Officer (PO)",
+    "slug": "sbi-po",
+    "category": "Banking",
+    "conductingBody": "SBI",
+    "level": "national",
+    "description": "SBI PO exam is conducted by the State Bank of India for recruitment of Probationary Officers in SBI branches across the country.",
+    "syllabus": [
+      {
+        "id": "sbi-prelims",
+        "title": "Preliminary Examination",
+        "children": [
+          { "id": "sbi-pre-english", "title": "English Language" },
+          { "id": "sbi-pre-quant", "title": "Quantitative Aptitude" },
+          { "id": "sbi-pre-reasoning", "title": "Reasoning Ability" }
+        ]
+      },
+      {
+        "id": "sbi-mains",
+        "title": "Mains Examination",
+        "children": [
+          { "id": "sbi-main-reasoning", "title": "Reasoning and Computer Aptitude" },
+          { "id": "sbi-main-analysis", "title": "Data Analysis and Interpretation" },
+          { "id": "sbi-main-gk", "title": "General/Economy/Banking Awareness" },
+          { "id": "sbi-main-english", "title": "English Language" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": 21,
+      "maxAge": 30,
+      "requiredDegree": "Bachelor's degree from a recognized university",
+      "maxAttempts": null,
+      "additionalNotes": "Age relaxation for SC/ST (5 years), OBC (3 years), PwD (10 years)"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 1.5, "totalApplicants": 2000000, "totalPassed": 30000 },
+        { "year": 2022, "passPercentage": 1.4, "totalApplicants": 1800000, "totalPassed": 25200 },
+        { "year": 2021, "passPercentage": 1.3, "totalApplicants": 1700000, "totalPassed": 22100 },
+        { "year": 2020, "passPercentage": 1.2, "totalApplicants": 1500000, "totalPassed": 18000 },
+        { "year": 2019, "passPercentage": 1.4, "totalApplicants": 1600000, "totalPassed": 22400 }
+      ],
+      "competitionRatio": 67
+    },
+    "featured": true,
+    "lastUpdated": "2024-04-10"
+  },
+  {
+    "id": "mpsc-state-services",
+    "name": "MPSC State Services Examination",
+    "slug": "mpsc-state-services",
+    "category": "Civil Services",
+    "conductingBody": "MPSC",
+    "level": "state",
+    "states": ["MH"],
+    "description": "Maharashtra Public Service Commission conducts this exam for recruitment to various Group A and Group B services in the Maharashtra state government.",
+    "syllabus": [
+      {
+        "id": "mpsc-prelims",
+        "title": "Preliminary Examination",
+        "children": [
+          {
+            "id": "mpsc-gs",
+            "title": "General Studies",
+            "children": [
+              { "id": "mpsc-gs-history", "title": "History of India and Maharashtra" },
+              { "id": "mpsc-gs-geography", "title": "Geography of India and Maharashtra" },
+              { "id": "mpsc-gs-polity", "title": "Indian Polity and Maharashtra Administration" }
+            ]
+          },
+          { "id": "mpsc-csat", "title": "CSAT" }
+        ]
+      },
+      {
+        "id": "mpsc-mains",
+        "title": "Mains Examination",
+        "children": [
+          { "id": "mpsc-main-marathi", "title": "Marathi and English" },
+          { "id": "mpsc-main-gs1", "title": "General Studies I" },
+          { "id": "mpsc-main-gs2", "title": "General Studies II" },
+          { "id": "mpsc-main-gs3", "title": "General Studies III" },
+          { "id": "mpsc-main-gs4", "title": "General Studies IV" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": 19,
+      "maxAge": 38,
+      "requiredDegree": "Bachelor's degree from a recognized university",
+      "maxAttempts": null,
+      "additionalNotes": "Age relaxation for reserved categories as per Maharashtra government rules"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 0.5, "totalApplicants": 400000, "totalPassed": 2000 },
+        { "year": 2022, "passPercentage": 0.4, "totalApplicants": 380000, "totalPassed": 1520 },
+        { "year": 2021, "passPercentage": 0.5, "totalApplicants": 350000, "totalPassed": 1750 },
+        { "year": 2020, "passPercentage": 0.3, "totalApplicants": 320000, "totalPassed": 960 },
+        { "year": 2019, "passPercentage": 0.4, "totalApplicants": 300000, "totalPassed": 1200 }
+      ],
+      "competitionRatio": 200
+    },
+    "featured": true,
+    "lastUpdated": "2024-07-05"
+  },
+  {
+    "id": "tnpsc-group1",
+    "name": "TNPSC Group 1 Services",
+    "slug": "tnpsc-group1",
+    "category": "Civil Services",
+    "conductingBody": "TNPSC",
+    "level": "state",
+    "states": ["TN"],
+    "description": "Tamil Nadu Public Service Commission Group 1 exam is conducted for recruitment to senior administrative posts in the Tamil Nadu state government.",
+    "syllabus": [
+      {
+        "id": "tnpsc-prelims",
+        "title": "Preliminary Examination",
+        "children": [
+          {
+            "id": "tnpsc-gs",
+            "title": "General Studies",
+            "children": [
+              { "id": "tnpsc-gs-tn-history", "title": "History of Tamil Nadu and India" },
+              { "id": "tnpsc-gs-geography", "title": "Geography" },
+              { "id": "tnpsc-gs-polity", "title": "Indian Polity and Tamil Nadu Administration" }
+            ]
+          },
+          { "id": "tnpsc-aptitude", "title": "Aptitude and Mental Ability" }
+        ]
+      },
+      {
+        "id": "tnpsc-mains",
+        "title": "Mains Examination",
+        "children": [
+          { "id": "tnpsc-main-tamil", "title": "Tamil Language" },
+          { "id": "tnpsc-main-gs", "title": "General Studies" },
+          { "id": "tnpsc-main-interview", "title": "Interview/Personality Test" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": 21,
+      "maxAge": 37,
+      "requiredDegree": "Bachelor's degree from a recognized university",
+      "maxAttempts": null,
+      "additionalNotes": "Must be a citizen of India. Knowledge of Tamil is mandatory"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 0.3, "totalApplicants": 500000, "totalPassed": 1500 },
+        { "year": 2022, "passPercentage": 0.3, "totalApplicants": 480000, "totalPassed": 1440 },
+        { "year": 2021, "passPercentage": 0.2, "totalApplicants": 450000, "totalPassed": 900 },
+        { "year": 2020, "passPercentage": 0.3, "totalApplicants": 420000, "totalPassed": 1260 },
+        { "year": 2019, "passPercentage": 0.2, "totalApplicants": 400000, "totalPassed": 800 }
+      ],
+      "competitionRatio": 333
+    },
+    "featured": false,
+    "lastUpdated": "2024-08-20"
+  },
+  {
+    "id": "wbcs",
+    "name": "West Bengal Civil Service (WBCS)",
+    "slug": "wbcs",
+    "category": "Civil Services",
+    "conductingBody": "WBPSC",
+    "level": "state",
+    "states": ["WB"],
+    "description": "West Bengal Civil Service examination is conducted by the West Bengal Public Service Commission for recruitment to various administrative posts in the West Bengal state government.",
+    "syllabus": [
+      {
+        "id": "wbcs-prelims",
+        "title": "Preliminary Examination",
+        "children": [
+          { "id": "wbcs-english", "title": "English Composition" },
+          { "id": "wbcs-gk", "title": "General Knowledge" },
+          { "id": "wbcs-quant", "title": "Quantitative Aptitude" },
+          { "id": "wbcs-reasoning", "title": "Reasoning" }
+        ]
+      },
+      {
+        "id": "wbcs-mains",
+        "title": "Mains Examination",
+        "children": [
+          { "id": "wbcs-main-bengali", "title": "Bengali/Hindi/Urdu/Nepali/Santali" },
+          { "id": "wbcs-main-english", "title": "English" },
+          { "id": "wbcs-main-gs1", "title": "General Studies I" },
+          { "id": "wbcs-main-gs2", "title": "General Studies II" },
+          { "id": "wbcs-main-optional", "title": "Optional Subject" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": 21,
+      "maxAge": 36,
+      "requiredDegree": "Bachelor's degree from a recognized university",
+      "maxAttempts": null,
+      "additionalNotes": "Age relaxation for SC/ST (5 years), OBC (3 years)"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 0.6, "totalApplicants": 300000, "totalPassed": 1800 },
+        { "year": 2022, "passPercentage": 0.5, "totalApplicants": 280000, "totalPassed": 1400 },
+        { "year": 2021, "passPercentage": 0.5, "totalApplicants": 260000, "totalPassed": 1300 },
+        { "year": 2020, "passPercentage": 0.4, "totalApplicants": 250000, "totalPassed": 1000 },
+        { "year": 2019, "passPercentage": 0.5, "totalApplicants": 240000, "totalPassed": 1200 }
+      ],
+      "competitionRatio": 167
+    },
+    "featured": false,
+    "lastUpdated": "2024-05-15"
+  },
+  {
+    "id": "kpsc-kas",
+    "name": "Karnataka Administrative Service (KAS)",
+    "slug": "kpsc-kas",
+    "category": "Civil Services",
+    "conductingBody": "KPSC",
+    "level": "state",
+    "states": ["KA"],
+    "description": "Karnataka Public Service Commission conducts the KAS exam for recruitment to Group A and Group B posts in the Karnataka state government.",
+    "syllabus": [
+      {
+        "id": "kas-prelims",
+        "title": "Preliminary Examination",
+        "children": [
+          {
+            "id": "kas-gs",
+            "title": "General Studies",
+            "children": [
+              { "id": "kas-gs-history", "title": "History of India and Karnataka" },
+              { "id": "kas-gs-polity", "title": "Indian Polity and Karnataka Governance" },
+              { "id": "kas-gs-economy", "title": "Indian Economy and Karnataka Economy" }
+            ]
+          },
+          { "id": "kas-csat", "title": "CSAT" }
+        ]
+      },
+      {
+        "id": "kas-mains",
+        "title": "Mains Examination",
+        "children": [
+          { "id": "kas-main-kannada", "title": "Kannada Language" },
+          { "id": "kas-main-english", "title": "English Language" },
+          { "id": "kas-main-gs1", "title": "General Studies Paper I" },
+          { "id": "kas-main-gs2", "title": "General Studies Paper II" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": 21,
+      "maxAge": 35,
+      "requiredDegree": "Bachelor's degree from a recognized university",
+      "maxAttempts": null,
+      "additionalNotes": "Must be a citizen of India. Knowledge of Kannada is desirable"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 0.4, "totalApplicants": 250000, "totalPassed": 1000 },
+        { "year": 2022, "passPercentage": 0.3, "totalApplicants": 230000, "totalPassed": 690 },
+        { "year": 2021, "passPercentage": 0.4, "totalApplicants": 210000, "totalPassed": 840 },
+        { "year": 2020, "passPercentage": 0.3, "totalApplicants": 200000, "totalPassed": 600 },
+        { "year": 2019, "passPercentage": 0.3, "totalApplicants": 190000, "totalPassed": 570 }
+      ],
+      "competitionRatio": 250
+    },
+    "featured": false,
+    "lastUpdated": "2024-09-10"
+  },
+  {
+    "id": "uppsc-pcs",
+    "name": "UPPSC Provincial Civil Service (PCS)",
+    "slug": "uppsc-pcs",
+    "category": "Civil Services",
+    "conductingBody": "UPPSC",
+    "level": "state",
+    "states": ["UP"],
+    "description": "Uttar Pradesh Public Service Commission conducts the PCS exam for recruitment to various administrative and allied services in Uttar Pradesh.",
+    "syllabus": [
+      {
+        "id": "uppsc-prelims",
+        "title": "Preliminary Examination",
+        "children": [
+          {
+            "id": "uppsc-gs",
+            "title": "General Studies",
+            "children": [
+              { "id": "uppsc-gs-history", "title": "Indian and UP History" },
+              { "id": "uppsc-gs-geography", "title": "Indian and UP Geography" },
+              { "id": "uppsc-gs-polity", "title": "Indian Polity" },
+              { "id": "uppsc-gs-economy", "title": "Indian Economy" }
+            ]
+          },
+          { "id": "uppsc-csat", "title": "CSAT" }
+        ]
+      },
+      {
+        "id": "uppsc-mains",
+        "title": "Mains Examination",
+        "children": [
+          { "id": "uppsc-main-hindi", "title": "Hindi" },
+          { "id": "uppsc-main-essay", "title": "Essay" },
+          { "id": "uppsc-main-gs1", "title": "General Studies I" },
+          { "id": "uppsc-main-gs2", "title": "General Studies II" },
+          { "id": "uppsc-main-gs3", "title": "General Studies III" },
+          { "id": "uppsc-main-gs4", "title": "General Studies IV" },
+          { "id": "uppsc-main-optional", "title": "Optional Subject (2 Papers)" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": 21,
+      "maxAge": 40,
+      "requiredDegree": "Bachelor's degree from a recognized university",
+      "maxAttempts": null,
+      "additionalNotes": "Age relaxation for SC/ST (5 years), OBC (3 years). Must be domicile of UP for certain posts"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 0.3, "totalApplicants": 600000, "totalPassed": 1800 },
+        { "year": 2022, "passPercentage": 0.3, "totalApplicants": 550000, "totalPassed": 1650 },
+        { "year": 2021, "passPercentage": 0.2, "totalApplicants": 500000, "totalPassed": 1000 },
+        { "year": 2020, "passPercentage": 0.3, "totalApplicants": 480000, "totalPassed": 1440 },
+        { "year": 2019, "passPercentage": 0.2, "totalApplicants": 450000, "totalPassed": 900 }
+      ],
+      "competitionRatio": 333
+    },
+    "featured": false,
+    "lastUpdated": "2024-04-25"
+  },
+  {
+    "id": "rpsc-ras",
+    "name": "RPSC Rajasthan Administrative Service (RAS)",
+    "slug": "rpsc-ras",
+    "category": "Civil Services",
+    "conductingBody": "RPSC",
+    "level": "state",
+    "states": ["RJ"],
+    "description": "Rajasthan Public Service Commission conducts the RAS exam for recruitment to various administrative services in the Rajasthan state government.",
+    "syllabus": [
+      {
+        "id": "ras-prelims",
+        "title": "Preliminary Examination",
+        "children": [
+          {
+            "id": "ras-gs",
+            "title": "General Knowledge and General Science",
+            "children": [
+              { "id": "ras-gs-rajasthan", "title": "History, Art, Culture of Rajasthan" },
+              { "id": "ras-gs-india", "title": "Indian History and Geography" },
+              { "id": "ras-gs-polity", "title": "Indian Polity and Rajasthan Polity" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ras-mains",
+        "title": "Mains Examination",
+        "children": [
+          { "id": "ras-main-gs1", "title": "General Studies I" },
+          { "id": "ras-main-gs2", "title": "General Studies II" },
+          { "id": "ras-main-gs3", "title": "General Studies III" },
+          { "id": "ras-main-hindi", "title": "Hindi" },
+          { "id": "ras-main-english", "title": "English" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": 21,
+      "maxAge": 40,
+      "requiredDegree": "Bachelor's degree from a recognized university",
+      "maxAttempts": null,
+      "additionalNotes": "Age relaxation for SC/ST (5 years), OBC (3 years). Domicile of Rajasthan required for state services"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 0.4, "totalApplicants": 350000, "totalPassed": 1400 },
+        { "year": 2022, "passPercentage": 0.3, "totalApplicants": 320000, "totalPassed": 960 },
+        { "year": 2021, "passPercentage": 0.4, "totalApplicants": 300000, "totalPassed": 1200 },
+        { "year": 2020, "passPercentage": 0.3, "totalApplicants": 280000, "totalPassed": 840 },
+        { "year": 2019, "passPercentage": 0.3, "totalApplicants": 260000, "totalPassed": 780 }
+      ],
+      "competitionRatio": 250
+    },
+    "featured": false,
+    "lastUpdated": "2024-06-30"
+  },
+  {
+    "id": "gpsc-class1",
+    "name": "GPSC Class 1-2 Services",
+    "slug": "gpsc-class1",
+    "category": "Civil Services",
+    "conductingBody": "GPSC",
+    "level": "state",
+    "states": ["GJ"],
+    "description": "Gujarat Public Service Commission conducts this exam for recruitment to Class 1 and Class 2 administrative posts in the Gujarat state government.",
+    "syllabus": [
+      {
+        "id": "gpsc-prelims",
+        "title": "Preliminary Examination",
+        "children": [
+          {
+            "id": "gpsc-gs",
+            "title": "General Studies",
+            "children": [
+              { "id": "gpsc-gs-gujarat", "title": "History and Culture of Gujarat" },
+              { "id": "gpsc-gs-india", "title": "Indian History and Geography" },
+              { "id": "gpsc-gs-polity", "title": "Indian Constitution and Gujarat Administration" }
+            ]
+          },
+          { "id": "gpsc-csat", "title": "Civil Services Aptitude Test" }
+        ]
+      },
+      {
+        "id": "gpsc-mains",
+        "title": "Mains Examination",
+        "children": [
+          { "id": "gpsc-main-gujarati", "title": "Gujarati Language" },
+          { "id": "gpsc-main-english", "title": "English Language" },
+          { "id": "gpsc-main-gs1", "title": "General Studies Paper I" },
+          { "id": "gpsc-main-gs2", "title": "General Studies Paper II" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": 21,
+      "maxAge": 35,
+      "requiredDegree": "Bachelor's degree from a recognized university",
+      "maxAttempts": null,
+      "additionalNotes": "Age relaxation for reserved categories as per Gujarat government rules"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 0.5, "totalApplicants": 200000, "totalPassed": 1000 },
+        { "year": 2022, "passPercentage": 0.4, "totalApplicants": 180000, "totalPassed": 720 },
+        { "year": 2021, "passPercentage": 0.5, "totalApplicants": 170000, "totalPassed": 850 },
+        { "year": 2020, "passPercentage": 0.4, "totalApplicants": 160000, "totalPassed": 640 },
+        { "year": 2019, "passPercentage": 0.4, "totalApplicants": 150000, "totalPassed": 600 }
+      ],
+      "competitionRatio": 200
+    },
+    "featured": false,
+    "lastUpdated": "2024-03-20"
+  },
+  {
+    "id": "bpsc-civil-services",
+    "name": "BPSC Civil Services Examination",
+    "slug": "bpsc-civil-services",
+    "category": "Civil Services",
+    "conductingBody": "BPSC",
+    "level": "state",
+    "states": ["BR"],
+    "description": "Bihar Public Service Commission conducts this exam for recruitment to various administrative posts in the Bihar state government.",
+    "syllabus": [
+      {
+        "id": "bpsc-prelims",
+        "title": "Preliminary Examination",
+        "children": [
+          {
+            "id": "bpsc-gs",
+            "title": "General Studies",
+            "children": [
+              { "id": "bpsc-gs-bihar", "title": "History and Geography of Bihar" },
+              { "id": "bpsc-gs-india", "title": "Indian National Movement" },
+              { "id": "bpsc-gs-science", "title": "General Science" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bpsc-mains",
+        "title": "Mains Examination",
+        "children": [
+          { "id": "bpsc-main-gs1", "title": "General Studies Paper I" },
+          { "id": "bpsc-main-gs2", "title": "General Studies Paper II" },
+          { "id": "bpsc-main-optional", "title": "Optional Subject" },
+          { "id": "bpsc-main-hindi", "title": "Hindi Language" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": 20,
+      "maxAge": 37,
+      "requiredDegree": "Bachelor's degree from a recognized university",
+      "maxAttempts": null,
+      "additionalNotes": "Age relaxation for SC/ST (5 years), OBC (3 years), Women (3 years)"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 0.3, "totalApplicants": 600000, "totalPassed": 1800 },
+        { "year": 2022, "passPercentage": 0.2, "totalApplicants": 550000, "totalPassed": 1100 },
+        { "year": 2021, "passPercentage": 0.3, "totalApplicants": 500000, "totalPassed": 1500 },
+        { "year": 2020, "passPercentage": 0.2, "totalApplicants": 480000, "totalPassed": 960 },
+        { "year": 2019, "passPercentage": 0.2, "totalApplicants": 450000, "totalPassed": 900 }
+      ],
+      "competitionRatio": 333
+    },
+    "featured": false,
+    "lastUpdated": "2024-07-15"
+  },
+  {
+    "id": "appsc-group1",
+    "name": "APPSC Group 1 Services",
+    "slug": "appsc-group1",
+    "category": "Civil Services",
+    "conductingBody": "APPSC",
+    "level": "state",
+    "states": ["AP"],
+    "description": "Andhra Pradesh Public Service Commission conducts Group 1 exam for recruitment to senior administrative posts in the Andhra Pradesh state government.",
+    "syllabus": [
+      {
+        "id": "appsc-prelims",
+        "title": "Preliminary Examination (Screening Test)",
+        "children": [
+          {
+            "id": "appsc-gs",
+            "title": "General Studies and Mental Ability",
+            "children": [
+              { "id": "appsc-gs-ap", "title": "History and Culture of Andhra Pradesh" },
+              { "id": "appsc-gs-india", "title": "Indian History and Geography" },
+              { "id": "appsc-gs-polity", "title": "Indian Polity and AP Administration" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "appsc-mains",
+        "title": "Mains Examination",
+        "children": [
+          { "id": "appsc-main-gs1", "title": "General Studies Paper I" },
+          { "id": "appsc-main-gs2", "title": "General Studies Paper II" },
+          { "id": "appsc-main-gs3", "title": "General Studies Paper III" },
+          { "id": "appsc-main-telugu", "title": "Telugu/Urdu Language" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": 21,
+      "maxAge": 42,
+      "requiredDegree": "Bachelor's degree from a recognized university",
+      "maxAttempts": null,
+      "additionalNotes": "Must be a local candidate of Andhra Pradesh. Age relaxation for reserved categories"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 0.4, "totalApplicants": 250000, "totalPassed": 1000 },
+        { "year": 2022, "passPercentage": 0.3, "totalApplicants": 230000, "totalPassed": 690 },
+        { "year": 2021, "passPercentage": 0.3, "totalApplicants": 220000, "totalPassed": 660 },
+        { "year": 2020, "passPercentage": 0.3, "totalApplicants": 200000, "totalPassed": 600 },
+        { "year": 2019, "passPercentage": 0.3, "totalApplicants": 190000, "totalPassed": 570 }
+      ],
+      "competitionRatio": 250
+    },
+    "featured": false,
+    "lastUpdated": "2024-08-05"
+  },
+  {
+    "id": "cds",
+    "name": "Combined Defence Services (CDS)",
+    "slug": "cds",
+    "category": "Defence",
+    "conductingBody": "UPSC",
+    "level": "national",
+    "description": "Combined Defence Services Examination is conducted by UPSC for recruitment into the Indian Military Academy, Indian Naval Academy, Air Force Academy, and Officers Training Academy.",
+    "syllabus": [
+      {
+        "id": "cds-written",
+        "title": "Written Examination",
+        "children": [
+          {
+            "id": "cds-english",
+            "title": "English",
+            "children": [
+              { "id": "cds-eng-comprehension", "title": "Reading Comprehension" },
+              { "id": "cds-eng-grammar", "title": "Grammar and Usage" },
+              { "id": "cds-eng-vocabulary", "title": "Vocabulary" }
+            ]
+          },
+          {
+            "id": "cds-gk",
+            "title": "General Knowledge",
+            "children": [
+              { "id": "cds-gk-history", "title": "History" },
+              { "id": "cds-gk-geography", "title": "Geography" },
+              { "id": "cds-gk-polity", "title": "Polity and Economics" },
+              { "id": "cds-gk-science", "title": "Physics, Chemistry, Biology" }
+            ]
+          },
+          {
+            "id": "cds-math",
+            "title": "Elementary Mathematics",
+            "children": [
+              { "id": "cds-math-arithmetic", "title": "Arithmetic" },
+              { "id": "cds-math-algebra", "title": "Algebra" },
+              { "id": "cds-math-geometry", "title": "Geometry and Trigonometry" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cds-ssb",
+        "title": "SSB Interview",
+        "children": [
+          { "id": "cds-ssb-screening", "title": "Screening Test" },
+          { "id": "cds-ssb-psychological", "title": "Psychological Tests" },
+          { "id": "cds-ssb-gto", "title": "Group Testing Officer Tasks" },
+          { "id": "cds-ssb-interview", "title": "Personal Interview" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "minAge": 19,
+      "maxAge": 25,
+      "requiredDegree": "Bachelor's degree (for IMA/INA/AFA) or any degree (for OTA)",
+      "maxAttempts": null,
+      "additionalNotes": "Only unmarried candidates eligible for IMA, INA, AFA. Both married and unmarried for OTA"
+    },
+    "passChance": {
+      "available": true,
+      "yearlyStats": [
+        { "year": 2023, "passPercentage": 3.5, "totalApplicants": 450000, "totalPassed": 15750 },
+        { "year": 2022, "passPercentage": 3.2, "totalApplicants": 420000, "totalPassed": 13440 },
+        { "year": 2021, "passPercentage": 3.0, "totalApplicants": 400000, "totalPassed": 12000 },
+        { "year": 2020, "passPercentage": 2.8, "totalApplicants": 380000, "totalPassed": 10640 },
+        { "year": 2019, "passPercentage": 3.1, "totalApplicants": 370000, "totalPassed": 11470 }
+      ],
+      "competitionRatio": 29
+    },
+    "featured": true,
+    "lastUpdated": "2024-02-15"
+  }
+]
