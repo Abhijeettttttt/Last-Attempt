@@ -122,23 +122,25 @@ export function LandingPage() {
 
       {/* Featured Exams Section */}
       <section className="mt-12" aria-labelledby="featured-exams-heading">
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
           <h2 id="featured-exams-heading" className="text-2xl font-bold text-text">
             Featured Exams
           </h2>
 
-          {/* Filters */}
-          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3">
-            <LevelFilter selectedLevel={selectedLevel} onLevelChange={handleLevelChange} />
-            {(selectedLevel === 'all' || selectedLevel === 'state') && (
-              <StateFilter
-                states={states}
-                selectedState={selectedState}
-                onStateSelect={handleStateSelect}
-              />
-            )}
-          </div>
+          {/* Level Filter */}
+          <LevelFilter selectedLevel={selectedLevel} onLevelChange={handleLevelChange} />
         </div>
+
+        {/* State Filter - shown below heading row when applicable */}
+        {(selectedLevel === 'all' || selectedLevel === 'state') && (
+          <div className="mb-6 max-w-xs">
+            <StateFilter
+              states={states}
+              selectedState={selectedState}
+              onStateSelect={handleStateSelect}
+            />
+          </div>
+        )}
 
         {/* Loading State */}
         {loading && (
