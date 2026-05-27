@@ -21,6 +21,7 @@
       "@/pages/*": ["./src/pages/*"],
       "@/models/*": ["./src/models/*"],
       "@/data/*": ["./src/data/*"],
+      "@/hooks/*": ["./src/hooks/*"],
       "@/search/*": ["./src/search/*"],
       "@/theme/*": ["./src/theme/*"]
     },

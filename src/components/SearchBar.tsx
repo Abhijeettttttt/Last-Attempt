@@ -5,14 +5,18 @@ import type { Exam } from '@/models/Exam';
 
 export interface SearchBarProps {
   onSearch: (query: string) => void;
+  onSelect?: (exam: Exam) => void;
   placeholder?: string;
   minChars?: number; // default: 2
+  disabled?: boolean;
 }
 
 export function SearchBar({
   onSearch,
+  onSelect,
   placeholder = 'Search exams by name, category, or conducting body...',
   minChars = 2,
+  disabled = false,
 }: SearchBarProps) {
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<SearchResult[]>([]);
@@ -68,7 +72,11 @@ export function SearchBar({
     setQuery(exam.name);
     setShowDropdown(false);
     setActiveIndex(-1);
-    onSearch(exam.name);
+    if (onSelect) {
+      onSelect(exam);
+    } else {
+      onSearch(exam.name);
+    }
   };
 
   const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
@@ -134,7 +142,7 @@ export function SearchBar({
   return (
     <div
       ref={containerRef}
-      className="relative w-full min-w-[50%]"
+      className={`relative w-full min-w-[50%] ${disabled ? 'opacity-60 cursor-not-allowed' : ''}`}
       role="combobox"
       aria-expanded={showDropdown}
       aria-haspopup="listbox"
@@ -168,7 +176,8 @@ export function SearchBar({
             }
           }}
           placeholder={placeholder}
-          className="w-full pl-12 pr-4 py-3 rounded-xl bg-surface border border-text/10 text-text placeholder:text-text/40 shadow-soft focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all duration-200 motion-reduce:transition-none text-base"
+          disabled={disabled}
+          className={`w-full pl-12 pr-4 py-3 rounded-xl bg-surface border border-text/10 text-text placeholder:text-text/40 shadow-soft focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all duration-200 motion-reduce:transition-none text-base ${disabled ? 'cursor-not-allowed' : ''}`}
           aria-label="Search exams"
           aria-autocomplete="list"
           aria-controls="search-results-listbox"

@@ -6,7 +6,11 @@ import { ExamCard } from '@/components/ExamCard';
 import { LevelFilter } from '@/components/LevelFilter';
 import { StateFilter } from '@/components/StateFilter';
 import { SkeletonLoader } from '@/components/SkeletonLoader';
+import { Waves } from '@/components/reactbits/Waves';
+import { SplitText } from '@/components/reactbits/SplitText';
+import { TiltedCard } from '@/components/reactbits/TiltedCard';
 import { loadExams, loadStates } from '@/data/dataLoader';
+import { searchEngine } from '@/search/SearchEngine';
 import type { Exam } from '@/models/Exam';
 import type { StateInfo } from '@/models/State';
 
@@ -23,6 +27,9 @@ export function LandingPage() {
   const [error, setError] = useState<string | null>(null);
   const [selectedLevel, setSelectedLevel] = useState<'all' | 'national' | 'state'>('all');
   const [selectedState, setSelectedState] = useState<string | null>(null);
+  const [searchEngineReady, setSearchEngineReady] = useState(false);
+  const [searchQuery, setSearchQuery] = useState<string>('');
+  const [searchResults, setSearchResults] = useState<Exam[] | null>(null);
 
   useEffect(() => {
     async function fetchData() {
@@ -32,6 +39,8 @@ export function LandingPage() {
         setExams(examData);
         setStates(stateData);
         setError(null);
+        searchEngine.initialize(examData);
+        setSearchEngineReady(true);
       } catch (err) {
         setError('Failed to load exam data. Please try again.');
         console.error('[LandingPage] Data loading error:', err);
@@ -44,7 +53,22 @@ export function LandingPage() {
 
   const handleSearch = useCallback(
     (query: string) => {
-      navigate(`/national?q=${encodeURIComponent(query)}`);
+      const trimmed = query.trim();
+      if (!trimmed) {
+        setSearchQuery('');
+        setSearchResults(null);
+        return;
+      }
+      setSearchQuery(trimmed);
+      const results = searchEngine.search(trimmed);
+      setSearchResults(results.map((r) => r.exam));
+    },
+    []
+  );
+
+  const handleSelect = useCallback(
+    (exam: Exam) => {
+      navigate(`/exam/${exam.slug}`);
     },
     [navigate]
   );
@@ -88,7 +112,20 @@ export function LandingPage() {
     .slice(0, 12);
 
   // Ensure we show at least 6 if available
-  const displayExams = featuredExams.length >= 6 ? featuredExams : filteredExams.slice(0, 12);
+  const defaultExams = featuredExams.length >= 6 ? featuredExams : filteredExams.slice(0, 12);
+
+  // When search is active, apply the same level/state filters to search results
+  const filteredSearchResults = searchResults !== null
+    ? searchResults.filter((exam) => {
+        if (selectedLevel === 'national' && exam.level !== 'national') return false;
+        if (selectedLevel === 'state' && exam.level !== 'state') return false;
+        if (selectedState && !exam.states?.includes(selectedState)) return false;
+        return true;
+      })
+    : null;
+
+  // When search is active, display filtered search results; otherwise show default featured exams
+  const displayExams = filteredSearchResults !== null ? filteredSearchResults : defaultExams;
 
   return (
     <div className="pb-12">
@@ -96,25 +133,33 @@ export function LandingPage() {
       <section className="relative py-16 md:py-24 flex flex-col items-center text-center overflow-hidden">
         {/* Background decorative elements */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
-          <div className="absolute -top-20 -right-20 w-72 h-72 bg-primary/5 rounded-full blur-3xl" />
-          <div className="absolute -bottom-10 -left-20 w-60 h-60 bg-secondary/5 rounded-full blur-3xl" />
+          <Waves opacity={0.08} color="var(--color-primary)" />
         </div>
 
         <div className="relative z-10 flex flex-col items-center w-full max-w-full">
-          {/* Large Logo */}
-          <div className="mb-8">
+          {/* Large Logo with scale-in effect */}
+          <div className="mb-6 animate-[logoReveal_0.8s_ease-out_forwards]">
+            <style>{`
+              @keyframes logoReveal {
+                from { opacity: 0; transform: scale(0.8) translateY(10px); }
+                to { opacity: 1; transform: scale(1) translateY(0); }
+              }
+            `}</style>
             <Logo size="large" />
           </div>
 
           {/* Tagline */}
-          <p className="text-lg md:text-xl text-text/70 mb-8 max-w-2xl px-4">
-            Your one-stop destination for discovering competitive and professional exams across India
-          </p>
+          <SplitText
+            text="Your one-stop destination for discovering competitive and professional exams across India"
+            className="text-lg md:text-xl text-text/70 mb-8 max-w-2xl px-4"
+            as="p"
+            duration={1200}
+          />
 
           {/* SearchBar - occupies at least 50% of hero section width */}
           <div className="w-full flex justify-center px-2 sm:px-0" style={{ minWidth: '50%' }}>
             <div className="w-full max-w-2xl min-w-[50%]">
-              <SearchBar onSearch={handleSearch} />
+              <SearchBar onSearch={handleSearch} onSelect={handleSelect} disabled={!searchEngineReady} />
             </div>
           </div>
         </div>
@@ -123,9 +168,24 @@ export function LandingPage() {
       {/* Featured Exams Section */}
       <section className="mt-12" aria-labelledby="featured-exams-heading">
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
-          <h2 id="featured-exams-heading" className="text-2xl font-bold text-text">
-            Featured Exams
-          </h2>
+          <div className="flex items-center gap-3">
+            <h2 id="featured-exams-heading" className="text-2xl font-bold text-text">
+              {searchQuery ? `Results for '${searchQuery}'` : 'Featured Exams'}
+            </h2>
+            {searchQuery && (
+              <button
+                onClick={() => {
+                  setSearchQuery('');
+                  setSearchResults(null);
+                }}
+                className="inline-flex items-center justify-center w-7 h-7 rounded-full text-text/60 hover:text-text hover:bg-surface-alt transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-primary/50"
+                aria-label="Clear search"
+                title="Clear search"
+              >
+                <span aria-hidden="true" className="text-lg leading-none">&times;</span>
+              </button>
+            )}
+          </div>
 
           {/* Level Filter */}
           <LevelFilter selectedLevel={selectedLevel} onLevelChange={handleLevelChange} />
@@ -168,7 +228,9 @@ export function LandingPage() {
         {!loading && !error && displayExams.length > 0 && (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {displayExams.map((exam) => (
-              <ExamCard key={exam.id} exam={exam} />
+              <TiltedCard key={exam.id} maxTilt={8} perspective={1000}>
+                <ExamCard exam={exam} />
+              </TiltedCard>
             ))}
           </div>
         )}

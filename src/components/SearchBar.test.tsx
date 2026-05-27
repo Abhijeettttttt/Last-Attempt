@@ -290,4 +290,91 @@ describe('SearchBar', () => {
     expect(screen.getByText(/Engineering/)).toBeInTheDocument();
     expect(screen.getByText(/NTA/)).toBeInTheDocument();
   });
+
+  describe('onSelect prop', () => {
+    it('calls onSelect instead of onSearch when a dropdown item is clicked', () => {
+      const onSearch = vi.fn();
+      const onSelect = vi.fn();
+      render(<SearchBar onSearch={onSearch} onSelect={onSelect} />);
+      const input = screen.getByRole('searchbox');
+
+      fireEvent.change(input, { target: { value: 'JEE' } });
+      act(() => { vi.advanceTimersByTime(300); });
+
+      fireEvent.click(screen.getByText('Joint Entrance Examination'));
+      expect(onSelect).toHaveBeenCalledWith(sampleExams[0]);
+      expect(onSearch).not.toHaveBeenCalled();
+    });
+
+    it('calls onSelect with the exam object when keyboard-selecting a dropdown item', () => {
+      const onSearch = vi.fn();
+      const onSelect = vi.fn();
+      render(<SearchBar onSearch={onSearch} onSelect={onSelect} />);
+      const input = screen.getByRole('searchbox');
+
+      fireEvent.change(input, { target: { value: 'JEE' } });
+      act(() => { vi.advanceTimersByTime(300); });
+
+      fireEvent.keyDown(input, { key: 'ArrowDown' });
+      fireEvent.keyDown(input, { key: 'Enter' });
+
+      expect(onSelect).toHaveBeenCalledWith(sampleExams[0]);
+      expect(onSearch).not.toHaveBeenCalled();
+    });
+
+    it('still calls onSearch on Enter without selection even when onSelect is provided', () => {
+      const onSearch = vi.fn();
+      const onSelect = vi.fn();
+      render(<SearchBar onSearch={onSearch} onSelect={onSelect} />);
+      const input = screen.getByRole('searchbox');
+
+      fireEvent.change(input, { target: { value: 'JEE' } });
+      act(() => { vi.advanceTimersByTime(300); });
+
+      // Press Enter without selecting a dropdown item
+      fireEvent.keyDown(input, { key: 'Enter' });
+
+      expect(onSearch).toHaveBeenCalledWith('JEE');
+      expect(onSelect).not.toHaveBeenCalled();
+    });
+
+    it('falls back to onSearch when onSelect is not provided', () => {
+      const onSearch = vi.fn();
+      render(<SearchBar onSearch={onSearch} />);
+      const input = screen.getByRole('searchbox');
+
+      fireEvent.change(input, { target: { value: 'JEE' } });
+      act(() => { vi.advanceTimersByTime(300); });
+
+      fireEvent.click(screen.getByText('Joint Entrance Examination'));
+      expect(onSearch).toHaveBeenCalledWith('Joint Entrance Examination');
+    });
+  });
+
+  describe('disabled prop', () => {
+    it('disables the input when disabled is true', () => {
+      render(<SearchBar onSearch={vi.fn()} disabled={true} />);
+      const input = screen.getByRole('searchbox');
+      expect(input).toBeDisabled();
+    });
+
+    it('applies reduced opacity styling when disabled', () => {
+      render(<SearchBar onSearch={vi.fn()} disabled={true} />);
+      const combobox = screen.getByRole('combobox');
+      expect(combobox.className).toContain('opacity-60');
+      expect(combobox.className).toContain('cursor-not-allowed');
+    });
+
+    it('input is not disabled by default', () => {
+      render(<SearchBar onSearch={vi.fn()} />);
+      const input = screen.getByRole('searchbox');
+      expect(input).not.toBeDisabled();
+    });
+
+    it('does not apply disabled styling when disabled is false', () => {
+      render(<SearchBar onSearch={vi.fn()} disabled={false} />);
+      const combobox = screen.getByRole('combobox');
+      expect(combobox.className).not.toContain('opacity-60');
+    });
+  });
 });

@@ -41,9 +41,6 @@ export function Header({ currentPath }: HeaderProps) {
             onClick={closeMenu}
           >
             <Logo size="small" />
-            <span className="font-bold text-lg text-text hidden sm:inline">
-              Last Attempt
-            </span>
           </Link>
 
           {/* Desktop navigation */}

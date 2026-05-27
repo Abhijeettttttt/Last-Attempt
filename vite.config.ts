@@ -12,6 +12,7 @@ export default defineConfig({
       '@/pages': path.resolve(__dirname, './src/pages'),
       '@/models': path.resolve(__dirname, './src/models'),
       '@/data': path.resolve(__dirname, './src/data'),
+      '@/hooks': path.resolve(__dirname, './src/hooks'),
       '@/search': path.resolve(__dirname, './src/search'),
       '@/theme': path.resolve(__dirname, './src/theme'),
     },
